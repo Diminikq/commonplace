@@ -90,3 +90,13 @@ Musculine is not muscular.
 
 If instead of heights and lengths, people compared intellects, the ranks would
 flip like shuffled decks.
+
+In war, low morale is often just high morality. (Why should soldiers'
+unwillingness to fight be a sign of low morale? Killing each other over
+imaginary concepts sounds pretty immoral to me.)
+
+The opposite of positive motivation is blackmail.
+
+Don't lose your mind; you'll need it.
+
+Homeopathy: let's hope water doesn't get Alzheimer's.
