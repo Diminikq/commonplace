@@ -1,5 +1,7 @@
 # **Aphorisms**
 
+A lie needs facts to cast a shadow.
+
 Looking for the bad in things is pessimism, but finding it is realism.
 
 He who knows that he knows nothing, knows more than he who doesn't.
@@ -25,8 +27,6 @@ It is easier to outrun your shadow than your reputation.
 
 Who can nothing and does nothing might as well not be alive.
 
-Even in a group of fools, there must be a king.
-
 Religion is the continuation of politics by other means. (variation on Carl von
 Clausewitz)
 
@@ -34,7 +34,7 @@ Tomu beda, komu protiví sa veda! (loosely Woe to him who turns against science)
 
 A lie grows only in proportion to our trust in it.
 
-When a fool attack the intelligence of the wise, he attacks his own.
+When a fool attacks the intelligence of the wise, he attacks his own.
 
 Staying silent is not the same as having nothing to say.
 
@@ -58,13 +58,13 @@ but written-down.)
 
 Reason takes you further.
 
-God is as powerful as human are creative.
+God is as powerful as humans are creative.
 
 Luck favors persistence.
 
-There is a king in evert pack of fools.
+There is a king in every pack of fools.
 
-Nobody rich fell out of the sky-it's just about wheree they landed.
+Nobody rich fell out of the sky-it's just about where they landed.
 
 Don't live the lifes of others-have the courage to live your own.
 
@@ -84,17 +84,15 @@ spiro, spero")
 
 Life doesn't end with death; it ends with inaction.
 
-Traditions oppose progress; stagnation oposes human survival.
+Traditions oppose progress; stagnation opposes human survival.
 
-Musculine is not muscular.
+Masculine is not muscular.
 
 If instead of heights and lengths, people compared intellects, the ranks would
 flip like shuffled decks.
 
-In war, low morale is often just high morality. (Why should soldiers'
-unwillingness to fight be a sign of low morale? Killing each other over
-imaginary concepts sounds pretty immoral to me.)
-
+In war, low morale is often just high morality.
+ 
 The opposite of positive motivation is blackmail.
 
 Don't lose your mind; you'll need it.
