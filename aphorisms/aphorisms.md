@@ -66,7 +66,7 @@ There is a king in every pack of fools.
 
 Nobody rich fell out of the sky-it's just about where they landed.
 
-Don't live the lifes of others-have the courage to live your own.
+Don't live the lives of others-have the courage to live your own.
 
 Nowadays, people are even busy being idle.
 
